@@ -1,5 +1,3 @@
-# actions / accept
-
 ### File path
 
 `src/actions/accept.php`
