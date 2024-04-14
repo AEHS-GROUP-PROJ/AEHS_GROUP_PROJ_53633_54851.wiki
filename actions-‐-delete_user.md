@@ -10,4 +10,4 @@ This file performs deleting the user by administrator.
 
 - Access check (only admin allowed)
 - Input checks
-- deleting the user record
+- Deleting the user record
