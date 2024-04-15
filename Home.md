@@ -1,3 +1,5 @@
 # Welcome to the projects wiki!
 
-Here the codebase will be documented. Hopefully.
+This wiki documents the code.
+
+Please refer to the pages on the right to find out the logic of each action.
