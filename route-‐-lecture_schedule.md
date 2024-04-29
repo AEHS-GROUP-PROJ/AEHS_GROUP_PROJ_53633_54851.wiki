@@ -1,5 +1,3 @@
-# lecture_schedule (route)
-
 ## File
 
 `routes/lecture_schedule.html`
