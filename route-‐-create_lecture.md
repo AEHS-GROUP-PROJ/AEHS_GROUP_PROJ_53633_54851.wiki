@@ -1,4 +1,4 @@
-# lecture_schedule (route)
+# create_lecture (route)
 
 ## File
 
