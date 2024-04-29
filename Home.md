@@ -4,7 +4,7 @@ This wiki documents the code.
 
 Please refer to the pages on the right to find out the logic of each action.
 
-# Routes
+## Routes
 
 | Route | Description |
 | -------- | ------- |
