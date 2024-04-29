@@ -1,4 +1,4 @@
-# lecture_edit (route)
+# edit_lecture (route)
 
 ## File
 
@@ -10,7 +10,7 @@ This route can be accessed by administrators and lecturers.
 
 ## Description
 
-This route renders a form allowing to schedule a new lecture. The form includes following fields:
+This route renders a form allowing to update an existing lecture record. The form includes following fields:
 
 * Lecture title
 * Lectures planned time
