@@ -1,5 +1,3 @@
-# edit_lecture (route)
-
 ## File
 
 `routes/edit_lecture.html`
