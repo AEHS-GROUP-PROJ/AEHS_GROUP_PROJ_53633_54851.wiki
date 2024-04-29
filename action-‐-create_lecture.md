@@ -17,9 +17,9 @@ This file performs creating a new lecture by administrator or lecturer.
 
 ### Tests
 
-`tests/create_classroom.test.php`
+`tests/create_lecture.test.php`
 
-1. `testAccessDeniedForNonAdmins` tests that non-admin users are denied access.
-2. `testPayloadMissing` tests that an error message is displayed when the required `title` and `location` POST parameters are missing.
-3. `testTitleValidation` tests that an error message is displayed when the `title` POST parameter is empty.
-4. `testLocationValidation` tests that an error message is displayed when the `location` POST parameter is empty.
+1. `testEmptyTitle` tests that an error message is displayed when no lecture title is provided.
+2. `testLectureStartsEarlierThanTomorrow` tests that an error message is displayed when the lecture is scheduled earlier than tomorrow.
+3. `testInvalidCourse` tests that an error message is displayed when invalid course value is provided.
+4. `testCourseAlreadyHasLectureAtThisTime` tests that an error message is displayed when there’s a timeframe overlap with another existing lecture.
