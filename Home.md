@@ -18,6 +18,6 @@ Please refer to the pages on the right to find out the logic of each action.
 | Action | Description |
 | -------- | ------- |
 | [create_lecture](action-‐-create_lecture) | Performs creation of a new lecture record |
-| [delete_lecture](action-‐-lecture_schedule) | Performs deletion of an existing lecture record |
+| [delete_lecture](action-‐-delete_lecture) | Performs deletion of an existing lecture record |
 | [edit_lecture](action-‐-edit_lecture) | Performs updating of an existing lecture record |
 
