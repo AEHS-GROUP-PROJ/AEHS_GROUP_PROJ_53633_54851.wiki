@@ -1,5 +1,3 @@
-# create_lecture (route)
-
 ## File
 
 `routes/create_lecture.html`
