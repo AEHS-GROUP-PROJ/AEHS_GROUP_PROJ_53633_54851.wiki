@@ -11,5 +11,5 @@ Please refer to the pages on the right to find out the logic of each action.
 | [create_lecture](route-‐-create_lecture) | Renders a form allowing to schedule a new lecture |
 | [edit_lecture](route-‐-edit_lecture) | Renders a form allowing to edit existing lecture record |
 | [lecture_schedule](route-‐-lecture_schedule) | Renders a list of upcoming lectures grouped by courses |
-| [mu_lectures](route-‐-my_lectures) | Renders a list of student's past and upcoming lectures |
+| [my_lectures](route-‐-my_lectures) | Renders a list of student's past and upcoming lectures |
 
