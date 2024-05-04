@@ -8,6 +8,7 @@ Please refer to the pages on the right to find out the logic of each action.
 
 | Route | Description |
 | -------- | ------- |
+| [attendance](route-‐-attendance) | Renders a screen allowing lecturers to track lecture attendance |
 | [create_lecture](route-‐-create_lecture) | Renders a form allowing to schedule a new lecture |
 | [edit_lecture](route-‐-edit_lecture) | Renders a form allowing to edit existing lecture record |
 | [lecture_schedule](route-‐-lecture_schedule) | Renders a list of upcoming lectures grouped by courses |
