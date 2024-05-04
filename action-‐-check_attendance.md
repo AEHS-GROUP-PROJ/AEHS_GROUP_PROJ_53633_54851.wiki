@@ -1,10 +1,10 @@
 ### File path
 
-`src/actions/create_lecture.php`
+`src/actions/check_attendance.php`
 
 ### Description
 
-This file performs creating a new lecture by administrator or lecturer.
+This file performs marking user's presence/absence for the lectures student is enrolled in.
 
 ### Business logic
 
