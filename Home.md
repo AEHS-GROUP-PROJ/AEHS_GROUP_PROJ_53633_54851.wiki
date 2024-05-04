@@ -8,7 +8,7 @@ Please refer to the pages on the right to find out the logic of each action.
 
 | Route | Description |
 | -------- | ------- |
-| [create_lecture](route-‐-create_lecture) | Renders a form allowing to schedule a new lecture (present/absent) |
+| [create_lecture](route-‐-create_lecture) | Renders a form allowing to schedule a new lecture |
 | [edit_lecture](route-‐-edit_lecture) | Renders a form allowing to edit existing lecture record |
 | [lecture_schedule](route-‐-lecture_schedule) | Renders a list of upcoming lectures grouped by courses |
 | [my_lectures](route-‐-my_lectures) | Renders a list of student's past and upcoming lectures |
@@ -17,7 +17,7 @@ Please refer to the pages on the right to find out the logic of each action.
 
 | Action | Description |
 | -------- | ------- |
-| [check_attendance](action-‐-check_attendance) | Marks student's lecture attendance |
+| [check_attendance](action-‐-check_attendance) | Marks student's lecture attendance (present/absent) |
 | [create_lecture](action-‐-create_lecture) | Performs creation of a new lecture record |
 | [delete_lecture](action-‐-delete_lecture) | Performs deletion of an existing lecture record |
 | [edit_lecture](action-‐-edit_lecture) | Performs updating of an existing lecture record |
