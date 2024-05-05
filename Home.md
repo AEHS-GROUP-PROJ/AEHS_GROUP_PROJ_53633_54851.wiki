@@ -22,7 +22,10 @@ Please refer to the following route/action pages to learn about implemented func
 | Action | Description |
 | -------- | ------- |
 | [check_attendance](action-‐-check_attendance) | Marks student's lecture attendance (present/absent) |
+| [create_classroom](action-‐-create_classroom) | Performs creation of a new classroom record |
 | [create_lecture](action-‐-create_lecture) | Performs creation of a new lecture record |
+| [delete_classroom](action-‐-delete_classroom) | Performs deletion of an existing classroom record |
 | [delete_lecture](action-‐-delete_lecture) | Performs deletion of an existing lecture record |
+| [edit_classroom](action-‐-edit_classroom) | Performs updating of an existing classroom record |
 | [edit_lecture](action-‐-edit_lecture) | Performs updating of an existing lecture record |
 
