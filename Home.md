@@ -1,8 +1,8 @@
-# Welcome to the projects wiki!
+# Student Information System
 
-This wiki documents the code.
+This wiki documents the project's code.
 
-Please refer to the pages on the right to find out the logic of each action.
+Please refer to the following route/action pages to learn about implemented functionalities.
 
 ## Routes
 
