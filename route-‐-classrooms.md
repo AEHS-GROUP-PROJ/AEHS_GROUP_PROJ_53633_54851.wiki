@@ -4,15 +4,8 @@
 
 ## Access
 
-This route can be accessed by administrators.
+Lecturers, Administrators
 
 ## Description
 
-This route renders a list of existing classrooms, including classroom management controls. Following data is being dispplayed:
-
-* Classroom title
-* Classroom location
-* Classroom capacity
-* Edit/delete controls
-
-Administrators are able to manage classroom availability using this screen, specifying available classroom capacity, so the lecturers will be aware of which classroom better suites their planned lectures.
+This route empowers users to view and manage classroom-related information effortlessly. Whether creating new classrooms or updating existing records, users can utilize this feature to streamline classroom management tasks with precision and ease.
