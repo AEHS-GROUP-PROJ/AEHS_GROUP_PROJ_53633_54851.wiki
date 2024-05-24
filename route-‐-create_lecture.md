@@ -4,16 +4,8 @@
 
 ## Access
 
-This route can be accessed by administrators and lecturers.
+Lecturers
 
 ## Description
 
-This route renders a form allowing to schedule a new lecture. The form includes following fields:
-
-* Lecture title
-* Lectures planned time
-* Course (select)
-* Lecturer (select)
-* Location (select)
-
-The form does not allow to submit a lecture having planned time that intersects with an existing lecture for the course/lecturer or location.
+Designed to streamline lecture scheduling, this route provides lecturers with a user-friendly interface for creating new lecture sessions. By specifying pertinent details such as dates, times, and venues, lecturers can orchestrate academic sessions seamlessly within their courses.
