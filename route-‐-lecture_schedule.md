@@ -4,16 +4,8 @@
 
 ## Access
 
-This route can be accessed by administrators and lecturers.
+Students, Lecturers
 
 ## Description
 
-This route renders a list of upcoming lectures grouped by courses they belong to. The list includes following information related to lectures:
-
-* Lecture title
-* Lecturer name
-* Location
-* Time
-* Course capacity (to help lecturers and administrators to choose proper classrooms)
-
-Lectures that don't yet have attendance records are allowed to be updated or cancelled.
+This route provides students and lecturers with a centralized platform for accessing upcoming lecture schedules. By organizing lectures by course and date, this feature enhances scheduling efficiency and ensures seamless coordination between students and instructors.
