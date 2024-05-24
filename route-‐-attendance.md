@@ -4,13 +4,8 @@
 
 ## Access
 
-This route can be accessed by lecturers.
+Lecturers
 
 ## Description
 
-This route renders a screen allowing lecturers to track attendance records. This view provides following data:
-
-* Current lecture titles
-* Enrolled students full names
-* Enrolled students emails
-* Present/Absent controls
+Designed specifically for lecturers, this route facilitates efficient tracking of lecture attendance. Through an intuitive interface, lecturers can promptly mark attendance and access attendance records, thereby ensuring accountability and engagement among students.
