@@ -1,24 +1,13 @@
 ### File path
 
-`src/actions/create_lecture.php`
+`src/actions/edit_lecture.php`
 
 ### Description
 
-This file performs creating a new lecture by administrator or lecturer.
+Performs the updating of an existing lecture record.
 
 ### Business logic
 
-- Access check
-- Input checks
-- Checking if lecture for similar timeframe for the course already exists
-- Checking if lecture for similar timeframe for the lecturer already exists
-- Checking if lecture for similar timeframe for the classroom already exists
-- Updating a lecture record
-
-### Tests
-
-`tests/edit_lecture.test.php`
-
-1. `testAccessDeniedForNonAdminNonLecturer` tests that non-admin and non-lecturer users are denied access.
-2. `testPayloadMissing` tests that an error message is displayed when the required `lecture` POST parameter is missing.
-3. `testEmptyTitle` tests that an error message is displayed when no lecture title is provided.
+- Authenticate the user as a lecturer.
+- Validate the updated lecture details provided.
+- Update the lecture record in the database.
