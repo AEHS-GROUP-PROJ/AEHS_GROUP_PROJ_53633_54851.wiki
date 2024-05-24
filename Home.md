@@ -19,7 +19,7 @@ Please refer to the following route/action pages to learn about implemented func
 | [create_lecture](route-‐-create_lecture) | Renders a form allowing to schedule a new lecture |
 | [create_user](route-‐-create_user) | Renders a form allowing admins to create a new user |
 | [edit_announcement](route-‐-edit_announcement) | Renders a form allowing to edit existing announcement |
-| [assignment](route-‐-edit_assignment) | Renders a form allowing to edit existing assignment |
+| [edit_assignment](route-‐-edit_assignment) | Renders a form allowing to edit existing assignment |
 | [edit_classroom](route-‐-edit_classroom) | Renders a form allowing to edit existing classroom record |
 | [edit_course](route-‐-edit_course) | Renders a form allowing to edit existing course record |
 | [edit_lecture](route-‐-edit_lecture) | Renders a form allowing to edit existing lecture record |
