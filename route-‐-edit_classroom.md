@@ -4,12 +4,8 @@
 
 ## Access
 
-This route can be accessed by administrators.
+Administrators
 
 ## Description
 
-This route renders a form allowing to update an existing classroom record. The form includes following fields:
-
-* Classroom title
-* Classroom location
-* Classroom capacity
+Designed to optimize classroom management, this route enables administrators to edit existing classroom records effortlessly. From updating room configurations to revising resource allocations, administrators can ensure optimal utilization of academic spaces with ease.
