@@ -31,7 +31,7 @@ Please refer to the following route/action pages to learn about implemented func
 | [my_assignments](route-‐-my_assignments) | Renders a list of assignments relevant to current user |
 | [my_courses](route-‐-my_courses) | Renders a list of courses relevant to current user |
 | [my_lectures](route-‐-my_lectures) | Renders a list of student's past and upcoming lectures |
-| [my_signin](route-‐-signin) | Renders the sign-in form |
+| [signin](route-‐-signin) | Renders the sign-in form |
 | [submit_assignment](route-‐-submit_assignment) | Renders a form allowing student to submit an assignment |
 | [user_management](route-‐-user_management) | Renders a list of users allowing administrators to manage them |
 
