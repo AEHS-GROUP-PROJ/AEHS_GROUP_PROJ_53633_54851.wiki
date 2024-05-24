@@ -4,12 +4,8 @@
 
 ## Access
 
-This route can be accessed by administrators.
+Administrators
 
 ## Description
 
-This route renders a form allowing administrators to create a new classroom. The form includes following fields:
-
-* Classroom title
-* Classroom location
-* Classroom capacity
+This route empowers administrators to create new classrooms with ease and efficiency. From specifying room capacities to outlining available resources, administrators can customize classroom details to accommodate diverse academic needs effectively.
