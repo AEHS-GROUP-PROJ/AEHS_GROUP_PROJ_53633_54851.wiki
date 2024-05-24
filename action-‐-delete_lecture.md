@@ -1,23 +1,13 @@
 ### File path
 
-`src/actions/delete_course.php`
+`src/actions/delete_lecture.php`
 
 ### Description
 
-This file performs deletion (cancellation) of the existing lecture by administrator or lecturer.
+Performs the deletion of an existing lecture record.
 
 ### Business logic
 
-- Access check
-- Input checks
-- Checking if attendance record for the lecture exists
-- Deleting the course record
-
-### Tests
-
-`tests/delete_lecture.test.php`
-
-1. `testAccessDeniedForNonAdminsAndNonLecturers` tests that non-admin and non-lecturer users are denied access.
-2. `testPayloadMissing` tests that an error message is displayed when the required `lecture` POST parameter is missing.
-3. `testLectureAttended` tests that an error message is displayed when the lecture has attendance records.
-4. `testLectureDeletion` tests that a success message is displayed when the lecture is successfully deleted.
+- Authenticate the user as a lecturer or administrator.
+- Validate the existence of the lecture in the database.
+- Delete the lecture record from the database.
